@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "2.19.7"
+  version: "2.19.9"
 
 package:
   name: moor
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/walles/moor/archive/v${{ version }}.tar.gz
-  sha256: 940547b19cd7307b93572739fbc9b71dcb196a191f05fb941e472295d9389f3a
+  sha256: cfbb70c2ef5663d756663d1d104af0b31f928778a2f0c0c3e4d2620cc9f33119
 
 build:
   number: 0
